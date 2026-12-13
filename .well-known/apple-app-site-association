@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["U7YV6569D7.org.arpc.unity.gborrelli"],
+        "components": [
+          { "/": "/j", "comment": "join links: https://visroom.app/j?room=…" },
+          { "/": "/j/*" }
+        ]
+      }
+    ]
+  }
+}
